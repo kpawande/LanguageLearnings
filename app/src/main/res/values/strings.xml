@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">LearningLanguages</string>
+    <string name="community_title">Community</string>
+    <string name="badge_new">NEW</string>
+    <string name="native_label">NATIVE</string>
+    <string name="learns_label">LEARNS</string>
+    <string name="help_text_template">I can help you learn %s.</string>
+</resources>
